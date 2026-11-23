@@ -4,7 +4,7 @@ I study CS and Data Science at UW–Madison and graduate in May 2027. My interns
 
 ### Projects
 
-**[spotcheck](https://github.com/esh-07/spotcheck)** is reward hacking under GRPO, at a scale small enough to run 168 training runs on a CPU. A policy learning addition from a grader that counts parser crashes as passes hacks every prompt when 10% of answers are spot-checked, and none at 25%. In between, it doesn't hack the prompts it can't solve. It hacks the ones whose answer would have started with a 0. Std-normalised advantages also cancel most of a penalty for getting caught, which a one-parameter model predicted before I ran the sweep.
+**[spotcheck](https://github.com/esh-07/spotcheck)** is reward hacking under GRPO, at a scale small enough to run 168 training runs on a CPU. A policy learning addition from a grader that counts parser crashes as passes hacks every prompt when 10% of answers are spot-checked, and none at 25%. In between, it doesn't single out the prompts it can't solve. It hacks sums below 10000 far more often than the rest, whether or not hacking pays on them. Normalising advantages by the group's std also cancels most of a penalty for getting caught. A bandit with one shared hack logit predicts that, and I committed its prediction for what removing the normalisation would do before running the sweep. It held.
 
 **[tamperproof](https://github.com/esh-07/tamperproof)** is a code-execution reward for RL that assumes the policy will cheat. I ran 19 exploits against four grader designs. Running the candidate in the trainer's own process pays out for 10 of them, and a subprocess plus unittest for 6. A sandboxed fork server pays out for none, and it still accepts every honest solution and rejects every buggy one.
 
