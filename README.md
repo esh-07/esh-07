@@ -8,7 +8,7 @@ I study CS and Data Science at UW–Madison and graduate in May 2027. My interns
 
 **[tamperproof](https://github.com/esh-07/tamperproof)** is a code-execution reward for RL that assumes the policy will cheat. I ran 19 exploits against four grader designs. Running the candidate in the trainer's own process pays out for 10 of them, and a subprocess plus unittest for 6. A sandboxed fork server pays out for none, and it still accepts every honest solution and rejects every buggy one.
 
-**[fanout](https://github.com/esh-07/fanout)** is an inference engine for GRPO rollouts in plain PyTorch, with a paged KV cache, continuous batching, and copy-on-write forking for the G samples of each prompt. It prefills each prompt once instead of eight times, and every engine variant produces token-identical output to a no-cache reference. Under a roofline model of an 8B model on an H100 with a 4 GiB KV budget, that's 6.7× static batching and 1.4× paged attention alone.
+**[fanout](https://github.com/esh-07/fanout)** is an inference engine for GRPO rollouts in plain PyTorch, with a paged KV cache, continuous batching, and copy-on-write forking for the G samples of each prompt. It prefills each prompt once instead of eight times, and every engine variant produces token-identical output to a no-cache reference. Under a roofline model of an 8B model on an H100, that's 6.7× static batching and 1.4× paged attention alone when KV memory is tight (4 GiB), and 2.2× and 1.28× with the roughly 50 GB a real H100 has.
 
 Older things: [Python-Projects](https://github.com/esh-07/Python-Projects) (a DQN Snake agent with the backward pass written by hand in NumPy, MNIST from scratch) and [portfolio](https://github.com/esh-07/portfolio), the source of my site.
 
