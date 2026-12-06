@@ -27,7 +27,7 @@
 
 <div align="center">
 
-| | |
+| Project | What it is |
 |---|---|
 | [**spotcheck**](https://github.com/esh-07/spotcheck) | Reward hacking under GRPO: how much spot-checking stops it, and what the policy learns instead |
 | [**tamperproof**](https://github.com/esh-07/tamperproof) | A code-execution reward for RL that assumes the policy will cheat: 19 exploits against 4 grader designs |
