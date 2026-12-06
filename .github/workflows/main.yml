@@ -1,5 +1,5 @@
-# Builds the images on the profile README (contribution snake, stats, top
-# languages, streak) and publishes them to the `output` branch, so the README
+# Builds the images on the profile README (contribution snake, top languages,
+# streak) and publishes them to the `output` branch, so the README
 # loads them from this repo instead of public image servers.
 name: Generate profile images
 
@@ -29,19 +29,11 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Stats card
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&theme=react&border_radius=10
-          path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Top languages card
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10
+          options: username=${{ github.repository_owner }}&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5
           path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
