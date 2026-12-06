@@ -1,15 +1,82 @@
-# Eshaan Chaturvedi
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=esh-07.esh-07" />
 
-I study CS and Data Science at UW–Madison and graduate in May 2027. My internships have mostly been infrastructure: release automation at PlayStation, LLM inference benchmarking at Cohere, production engineering at Meta. Lately I've been working on the parts of RL post-training that sit around the model: generating rollouts, grading them, and what the policy learns when the grader is wrong.
+<h1 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=800&height=70&duration=4000&lines=Machine+Learning+Engineer+,+Software+Engineer;+I'm+Eshaan+Chaturvedi!👋;" />
+</h1>
 
-### Projects
+<h3 align="center">A Dedicated Machine Learning Engineer and Software Developer</h3>
 
-**[spotcheck](https://github.com/esh-07/spotcheck)** is reward hacking under GRPO, at a scale small enough to run 168 training runs on a CPU. A policy learning addition from a grader that counts parser crashes as passes hacks every prompt when 10% of answers are spot-checked, and essentially none at 25%. In between, it doesn't single out the prompts it can't solve. It hacks sums below 10000 far more often than the rest, whether or not hacking pays on them. Normalising advantages by the group's std also cancels most of a penalty for getting caught. A bandit with one shared hack logit predicts that, and I committed its prediction for what removing the normalisation would do before running the sweep. It held.
+<br/>
 
-**[tamperproof](https://github.com/esh-07/tamperproof)** is a code-execution reward for RL that assumes the policy will cheat. I ran 19 exploits against four grader designs. Running the candidate in the trainer's own process pays out for 10 of them, and a subprocess plus unittest for 6. A sandboxed fork server pays out for none, still accepts all 21 honest reference solutions and rejects all 21 subtly wrong ones, and grades a job in under 6 ms, about a fifth of the time it takes just to spawn a bare Python interpreter.
+<div align="center">
+ 
+ 🔭 I’m currently working on **Building different types of LLM's from scratch and through API's**
+ 
+ 🌱 I’m currently learning **AWS, Flutter, Docker**
 
-**[fanout](https://github.com/esh-07/fanout)** is an inference engine for GRPO rollouts in plain PyTorch, with a paged KV cache, continuous batching, and copy-on-write forking for the G samples of each prompt. It prefills each prompt once instead of eight times, and every engine variant produces token-identical output to a no-cache reference in float64. Under a roofline model of an 8B model on an H100, that's 6.7× static batching and 1.4× paged attention alone when KV memory is tight (4 GiB), and 2.2× and 1.28× with the roughly 50 GB of KV an 80 GB H100 has room for.
+💬 Ask me about **Python, LLM's, PyTorch... or anything [here](https://github.com/esh-07/Portfolio)**
 
-Older things: [Python-Projects](https://github.com/esh-07/Python-Projects) (a DQN Snake agent with the backward pass written by hand in NumPy, MNIST from scratch) and [portfolio](https://github.com/esh-07/portfolio), the source of my site.
+⚡ Fun fact **My Dream is to build the first AGI robot capable of mimicking humans.**
 
-[esh-07.github.io/portfolio](https://esh-07.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/eshaan-chaturvedi-9718851a1/) · eshaanchaturvedi@gmail.com
+ </div>
+ 
+<div align="center"> 
+  <a href="mailto:echaturvedi@wisc.edu">
+    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
+  </a>
+  <a href="https://www.linkedin.com/in/eshaan-chaturvedi-9718851a1/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+  </a>
+  <a href="https://github.com/esh-07/Portfolio" target="_blank">
+     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
+  </a>
+</div>
+
+ <hr/>
+ 
+<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+<br/>
+<div align="center">
+    <img src="https://skillicons.dev/icons?i=react,html,css,vscode,tailwind,git,r,flutter,sqlite,windows,ubuntu" />
+    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,typescript,cpp,cs,java,mysql,flask,docker,aws,azure,idea,linux" />
+</div>
+<br/>
+<hr/>
+
+<div align="center">
+  <h2>🐍 My Contributions 🐍</h2>
+  <br>
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/esh-07/esh-07/output/github-contribution-grid-snake.svg" />
+  
+  <br/><br/><br/>
+</div>
+
+<hr/>
+
+<h2 align="center">⚡ Stats ⚡</h2>
+<br>
+<div align="center">
+  <!-- Streak Stats Badge -->
+  <img width="390" src="https://streak-stats.demolab.com/?user=esh-07&count_private=true&theme=react&border_radius=10" alt="GitHub Streak Stats"/>
+  
+  <!-- GitHub Readme Stats -->
+  <img width="390" src="https://github-readme-stats.vercel.app/api?username=esh-07&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="Readme Stats" />
+  
+  <br/>
+  
+  <!-- Top Languages -->
+  <img width="325" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esh-07&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="Top Languages" />
+</div>
+
+
+<br/><br/>
+
+<hr/>
+
+<br/><br/>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=800&height=70&duration=4500&lines=Thanks+for+visiting!+Shoot+me+a+message+on+Linkedin!" alt="Typing SVG" />
+</h3>
+
+<br/>
