@@ -2,13 +2,11 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=800&height=70&duration=4000&lines=Hi%2C%20I%27m%20Eshaan%20Chaturvedi%20%F0%9F%91%8B;ML%20Systems%20%2B%20Reinforcement%20Learning" alt="Hi, I'm Eshaan Chaturvedi 👋" />
 </h1>
 
-<h3 align="center">CS + Data Science at UW–Madison · ML systems and reinforcement learning</h3>
+<h3 align="center">CS + Data Science @ UW–Madison · graduating May 2027</h3>
 
 <div align="center">
 
-🔭 I'm working on the infrastructure around RL post-training: rollouts, graders, and what a policy learns when the grader is wrong
-
-🎓 Studying **Computer Science and Data Science at UW–Madison**, graduating May 2027
+🔭 I'm working on **the parts of RL post-training that sit around the model**: rollouts, graders, and what a policy learns when the grader is wrong
 
 💼 Interned at **Cohere** (LLM inference benchmarking) and **PlayStation** (release automation)
 
@@ -16,20 +14,20 @@
 
 <br/>
 
-<a href="mailto:echaturvedi@wisc.edu"><img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/eshaan-chaturvedi-9718851a1/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:eshaanchaturvedi@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" /></a>
+<a href="https://www.linkedin.com/in/eshaan-chaturvedi-9718851a1/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" /></a>
 
 </div>
 
 <hr/>
 
-<h2 align="center">📌 Projects</h2>
+<h2 align="center">📌 Projects 📌</h2>
 
 <div align="center">
 
 | Project | What it is |
 |---|---|
-| [**spotcheck**](https://github.com/esh-07/spotcheck) | Reward hacking under GRPO: how much spot-checking stops it, and what the policy learns instead |
+| [**spotcheck**](https://github.com/esh-07/spotcheck) | A study of reward hacking under GRPO: how much spot-checking stops it, and what the policy learns when it doesn't |
 | [**tamperproof**](https://github.com/esh-07/tamperproof) | A code-execution reward for RL that assumes the policy will cheat: 19 exploits against 4 grader designs |
 | [**fanout**](https://github.com/esh-07/fanout) | A paged-KV inference engine for GRPO rollouts in plain PyTorch, with copy-on-write forking of each prompt's samples |
 
@@ -59,8 +57,8 @@
 <h2 align="center">⚡ Stats ⚡</h2>
 
 <div align="center">
-  <img width="390" alt="GitHub streak stats" src="https://raw.githubusercontent.com/esh-07/esh-07/output/streak.svg" />
-  <img width="390" alt="Most used languages" src="https://raw.githubusercontent.com/esh-07/esh-07/output/top-langs.svg" />
+  <img height="180" alt="GitHub streak stats" src="https://raw.githubusercontent.com/esh-07/esh-07/output/streak.svg" />
+  <img height="180" alt="Most used languages" src="https://raw.githubusercontent.com/esh-07/esh-07/output/top-langs.svg" />
 </div>
 
 <hr/>
