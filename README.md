@@ -23,13 +23,16 @@
 
 <h2 align="center">📌 Projects 📌</h2>
 
+<p align="center">Most of my recent work is on RL post-training: generating rollouts, grading them, and what a policy learns when the grader is wrong.<br/>The highlights are below. Scroll down for the pinned repos 👇</p>
+
 <div align="center">
 
-| Project | What it is |
+| Project | What it does and what I found |
 |---|---|
-| [**spotcheck**](https://github.com/esh-07/spotcheck) | A study of reward hacking under GRPO: how much spot-checking stops it, and what the policy learns when it doesn't |
-| [**tamperproof**](https://github.com/esh-07/tamperproof) | A code-execution reward for RL that assumes the policy will cheat: 19 exploits against 4 grader designs |
-| [**fanout**](https://github.com/esh-07/fanout) | A paged-KV inference engine for GRPO rollouts in plain PyTorch, with copy-on-write forking of each prompt's samples |
+| 🎯 [**spotcheck**](https://github.com/esh-07/spotcheck)<br/><sub>RL · reward hacking</sub> | A study of reward hacking under GRPO, small enough to run 168 training runs on a CPU.<br/>• At 10% spot-checking the policy hacks every prompt; at 25%, almost none.<br/>• In between, it hacks by a coarse prompt feature, not by where hacking actually pays.<br/>• Std-normalised advantages cancel most of a penalty for getting caught; a one-logit bandit model explains why, and its pre-registered prediction held. |
+| 🛡️ [**tamperproof**](https://github.com/esh-07/tamperproof)<br/><sub>RL environments · sandboxing</sub> | A code-execution reward for RL that assumes the policy will cheat.<br/>• 19 exploits against 4 grader designs: in-process exec pays out for 10, a sandboxed fork server for none.<br/>• Accepts all 21 honest reference solutions and rejects all 21 subtly wrong ones, at 5.8 ms per graded job.<br/>• Hit a CPython edge case: on builds that use close_range, `os.closerange(0, 0)` closes every fd, which broke the sandbox on Ubuntu's Python. |
+| ⚡ [**fanout**](https://github.com/esh-07/fanout)<br/><sub>ML systems · inference</sub> | An inference engine for GRPO rollouts in plain PyTorch: paged KV cache, continuous batching, chunked prefill.<br/>• Copy-on-write forking prefills each prompt once instead of once per sample.<br/>• Every engine variant matches a no-cache reference token for token (float64).<br/>• Modeled for an 8B model on an H100: 6.7× static batching and 1.4× paged attention alone with 4 GiB of KV. |
+| 🐍 [**Python-Projects**](https://github.com/esh-07/Python-Projects)<br/><sub>earlier work</sub> | A deep Q-learning Snake agent in PyTorch, then again in NumPy with the backward pass written by hand, and an MNIST classifier from scratch. |
 
 </div>
 
